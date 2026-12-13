@@ -29,6 +29,7 @@ On the side I work on **cybersecurity** (blue team / SOC).
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| **Flower Classifier** | Recognizes 102 flower species, for a course competition scored on accuracy, CPU speed and model size. I distilled large teachers (DINOv2, BioCLIP 2, ConvNeXt) into an 8.5 MB EfficientNet-B0 that reaches 99% top-1 on the Oxford 102 test set at about 12 ms per image on CPU. Private repo. | PyTorch, knowledge distillation, DINOv2, EfficientNet, TorchScript |
 | **[OmniSpeech](https://github.com/HasanBasriEngin/OmniSpeech-A-Hybrid-DSP-Voice-Transformation)** | Hybrid DSP and deep learning voice transformation: emotion conversion, voice cloning, gender and age morphing, singing voice synthesis. Desktop app built with a team of five. | PyTorch, Transformers, librosa, ONNX Runtime, FastAPI, Tauri |
 | **[Automated Assessment Website](https://github.com/HasanBasriEngin/Automated-Assessment-Website)** | AI-powered English learning platform with writing analysis, speaking assessment and quiz generation, using several LLM providers with automatic failover. | Gemini, Groq, React, TypeScript, Node.js |
 | **[Screen Share Privacy Guard](https://github.com/HasanBasriEngin/screen-share-privacy-guard)** | Chrome extension that detects and blurs personal data while you share your screen: card numbers (Luhn-validated), national IDs, IBANs, phone numbers, addresses and secrets. | JavaScript, Chrome Manifest V3 |
