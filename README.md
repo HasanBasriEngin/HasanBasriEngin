@@ -1,59 +1,53 @@
-#  About Me:
-A software engineering student working in cybersecurity, mainly on the SOC side. I also build full-stack applications end to end, from backend services and APIs to the frontend layer. I am currently preparing for the HTB Certified Defensive Security Analyst (CDSA) and CCNA certifications.
+# Hi, I'm Hasan Basri Engin 👋
 
-##  Socials:
+Software engineering student focused on **AI and machine learning**: deep learning, speech and audio models, and LLM-powered applications.
+I take models from training and evaluation all the way into working full-stack products.
+On the side I work on **cybersecurity** (blue team / SOC).
 
-**Click the badge below to view my LinkedIn profile.**
+[![Website](https://img.shields.io/badge/hasanbasri.me-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://hasanbasri.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hasan-basri-engin-732060276/)
+[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-111927?style=flat-square&logo=hackthebox&logoColor=9FEF00)](https://profile.hackthebox.com/profile/019fa249-02c8-70af-b61b-51e1c9e1d1a3)
+[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/hasan-basri-engin)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hasan-basri-engin-732060276/)
+## 🔭 Currently
 
-#  Development
+- Building AI products in team projects: a real-time voice translation meeting assistant and a multi-business AI support desk
+- Training compact image classifiers with knowledge distillation and quantization
+- Preparing for **HTB CDSA** and **CCNA** on the security side
 
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+## 🤝 Team projects
 
-##  Data & AI
+| Project | What I worked on | Contribution |
+| --- | --- | --- |
+| **[Student Information System (OBS)](https://github.com/sertugser/abu-sis)** | Ankara Bilim University's student information system, built by a team of six on .NET 10, React and PostgreSQL. I worked on course registration, academic term activation and the security pipeline: gitleaks secret scanning and automated security validation. | 91 commits · [16 merged PRs](https://github.com/sertugser/abu-sis/pulls?q=is%3Apr+author%3AHasanBasriEngin+is%3Amerged) |
+| **Voice Translation Meeting Assistant** | A local-first meeting assistant that captures microphone and browser-tab audio, shows live transcription and translation, and saves transcripts and meeting notes. TypeScript, Node.js, real-time speech recognition. | 148 commits · private repo |
+| **[SupportDesk AI](https://github.com/sertugser/supportdesk-ai)** | A multi-business AI customer support assistant. I built the multi-provider LLM client (Claude, Gemini, OpenRouter, self-hosted), the chat API with conversation logging and the business admin panel. Python. | [13 merged PRs](https://github.com/sertugser/supportdesk-ai/pulls?q=is%3Apr+author%3AHasanBasriEngin+is%3Amerged) |
+| **[GenApp .NET](https://github.com/sertugser/genapp-dotnet)** | Test-driven modernization of IBM's CICS General Insurance Application from COBOL to ASP.NET Core and PostgreSQL. I analysed and rebuilt the home, commercial and life policy operations and moved the sample data to PostgreSQL. | [11 merged PRs](https://github.com/sertugser/genapp-dotnet/pulls?q=is%3Apr+author%3AHasanBasriEngin+is%3Amerged) |
+| **[Fig LMS](https://github.com/sertugser/fig-lms)** | AI-assisted modernization of selected Moodle subsystems. I wrote the security KPI baseline, extracted Moodle's login and role rules, ran load tests comparing Moodle with the new system and redesigned the frontend. | [5 merged PRs](https://github.com/sertugser/fig-lms/pulls?q=is%3Apr+author%3AHasanBasriEngin+is%3Amerged) |
 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+## 🧠 My projects
 
-#  Cybersecurity
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[OmniSpeech](https://github.com/HasanBasriEngin/OmniSpeech-A-Hybrid-DSP-Voice-Transformation)** | Hybrid DSP and deep learning voice transformation: emotion conversion, voice cloning, gender and age morphing, singing voice synthesis. Desktop app built with a team of five. | PyTorch, Transformers, librosa, ONNX Runtime, FastAPI, Tauri |
+| **[Automated Assessment Website](https://github.com/HasanBasriEngin/Automated-Assessment-Website)** | AI-powered English learning platform with writing analysis, speaking assessment and quiz generation, using several LLM providers with automatic failover. | Gemini, Groq, React, TypeScript, Node.js |
+| **[Screen Share Privacy Guard](https://github.com/HasanBasriEngin/screen-share-privacy-guard)** | Chrome extension that detects and blurs personal data while you share your screen: card numbers (Luhn-validated), national IDs, IBANs, phone numbers, addresses and secrets. | JavaScript, Chrome Manifest V3 |
+| **[PrintShop](https://github.com/HasanBasriEngin/printshop-ecommerce-web-site)** | E-commerce site for 3D-printed products, live at [bulut3dbaski.com](https://bulut3dbaski.com/). | React, TypeScript, Supabase |
 
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+## 🛠 Tech
 
-#  Tools & Platforms
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-
-
+- **Machine learning:** PyTorch · TensorFlow · scikit-learn · Hugging Face Transformers · ONNX Runtime · NumPy · Pandas · SciPy · Jupyter
+- **Speech & vision:** librosa · speech recognition · voice conversion · OpenCV · knowledge distillation · quantization
+- **LLM applications:** Claude, Gemini, Groq and OpenRouter APIs · multi-provider failover · Streamlit
+- **Backend & web:** Python · FastAPI · C# / .NET · Node.js · TypeScript · React · PostgreSQL · Supabase
+- **Security (on the side):** Wireshark · Burp Suite · Kali Linux · Metasploit · OWASP · gitleaks
+- **Tools:** Linux · Git · GitHub Actions · VMware · Vercel
