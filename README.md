@@ -1,4 +1,4 @@
-# Hi, I'm Hasan Basri Engin 👋
+# Hi, I'm Hasan Basri Engin
 
 Software engineering student focused on **AI and machine learning**: deep learning, speech and audio models, and LLM-powered applications.
 I take models from training and evaluation all the way into working full-stack products.
@@ -9,13 +9,13 @@ On the side I work on **cybersecurity** (blue team / SOC).
 [![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-111927?style=flat-square&logo=hackthebox&logoColor=9FEF00)](https://profile.hackthebox.com/profile/019fa249-02c8-70af-b61b-51e1c9e1d1a3)
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/hasan-basri-engin)
 
-## 🔭 Currently
+## Currently
 
 - Building AI products in team projects: a real-time voice translation meeting assistant and a multi-business AI support desk
 - Training compact image classifiers with knowledge distillation and quantization
 - Preparing for **HTB CDSA** and **CCNA** on the security side
 
-## 🤝 Team projects
+## Team projects
 
 | Project | What I worked on | Contribution |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ On the side I work on **cybersecurity** (blue team / SOC).
 | **[GenApp .NET](https://github.com/sertugser/genapp-dotnet)** | Test-driven modernization of IBM's CICS General Insurance Application from COBOL to ASP.NET Core and PostgreSQL. I analysed and rebuilt the home, commercial and life policy operations and moved the sample data to PostgreSQL. | [11 merged PRs](https://github.com/sertugser/genapp-dotnet/pulls?q=is%3Apr+author%3AHasanBasriEngin+is%3Amerged) |
 | **[Fig LMS](https://github.com/sertugser/fig-lms)** | AI-assisted modernization of selected Moodle subsystems. I wrote the security KPI baseline, extracted Moodle's login and role rules, ran load tests comparing Moodle with the new system and redesigned the frontend. | [5 merged PRs](https://github.com/sertugser/fig-lms/pulls?q=is%3Apr+author%3AHasanBasriEngin+is%3Amerged) |
 
-## 🧠 My projects
+## My projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ On the side I work on **cybersecurity** (blue team / SOC).
 | **[Screen Share Privacy Guard](https://github.com/HasanBasriEngin/screen-share-privacy-guard)** | Chrome extension that detects and blurs personal data while you share your screen: card numbers (Luhn-validated), national IDs, IBANs, phone numbers, addresses and secrets. | JavaScript, Chrome Manifest V3 |
 | **[PrintShop](https://github.com/HasanBasriEngin/printshop-ecommerce-web-site)** | E-commerce site for 3D-printed products, live at [bulut3dbaski.com](https://bulut3dbaski.com/). | React, TypeScript, Supabase |
 
-## 🛠 Tech
+## Tech
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
