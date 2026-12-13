@@ -1,4 +1,4 @@
-name: Pac-Man contribution graph
+name: Galaga contribution graph
 
 on:
   schedule:
@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
     paths:
-      - .github/workflows/pacman.yml
+      - .github/workflows/galaga.yml
 
 jobs:
   generate:
@@ -17,11 +17,11 @@ jobs:
       contents: write
     steps:
       # Pinned to commit SHAs so a changed tag cannot swap in different code.
-      - name: Generate Pac-Man SVGs from the contribution graph
+      - name: Generate Galaga SVGs from the contribution graph
         uses: abozanona/pacman-contribution-graph@7332e1de7903ab780c3692a4127a59cc13872daa # v5.3.2
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: pacman
+          games: galaga
 
       - name: Push the SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
