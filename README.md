@@ -1,5 +1,10 @@
 # Hi, I'm Hasan Basri Engin
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=22&duration=3000&pause=1200&color=3FB950&vCenter=true&width=520&height=40&lines=AI+%26+Machine+Learning;Deep+learning+%C2%B7+Speech+%C2%B7+LLM+apps;Full-stack+development;Cybersecurity+on+the+side">
+  <img alt="AI and Machine Learning. Deep learning, speech and LLM apps. Full-stack development. Cybersecurity on the side." src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=22&duration=3000&pause=1200&color=1A7F37&vCenter=true&width=520&height=40&lines=AI+%26+Machine+Learning;Deep+learning+%C2%B7+Speech+%C2%B7+LLM+apps;Full-stack+development;Cybersecurity+on+the+side">
+</picture>
+
 Software engineering student focused on **AI and machine learning**: deep learning, speech and audio models, and LLM-powered applications.
 I take models from training and evaluation all the way into working full-stack products.
 On the side I work on **cybersecurity** (blue team / SOC).
@@ -52,3 +57,10 @@ On the side I work on **cybersecurity** (blue team / SOC).
 - **Backend & web:** Python · FastAPI · C# / .NET · Node.js · TypeScript · React · PostgreSQL · Supabase
 - **Security (on the side):** Wireshark · Burp Suite · Kali Linux · Metasploit · OWASP · gitleaks
 - **Tools:** Linux · Git · GitHub Actions · VMware · Vercel
+
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HasanBasriEngin/HasanBasriEngin/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man eating my GitHub contribution graph" src="https://raw.githubusercontent.com/HasanBasriEngin/HasanBasriEngin/output/pacman-contribution-graph.svg">
+</picture>
